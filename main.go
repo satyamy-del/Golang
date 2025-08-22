@@ -1,27 +1,13 @@
 package main
 
 import (
-	hello "company/01_Hello"
-	variables "company/02_variables"
-	function "company/03_function"
-	condition "company/04_condition"
-	loops "company/05_loops"
-	swt "company/06_switch"
-	arrays "company/07_arrays"
-	slice "company/08_slices"
-	variadic "company/09_variadic"
-	mp "company/10_map"
-	closure "company/11_closure"
-	pointers "company/12_pointers"
-	st "company/13_structs"
-	methods "company/14_methods"
-	interf "company/15_interface"
+	chn "company/18_channels"
 	"fmt"
 )
 
 func main() {
 	fmt.Println("Starting the Go program...")
-	hello.Hello()
+	/*hello.Hello()
 	variables.Variables()
 	function.Function()
 	condition.Condition()
@@ -48,6 +34,12 @@ func main() {
 	methods.Methods2()
 	methods.Methods3()
 	interf.Interface()
-	interf.Interface2()
+	dfr.Defer()
+	goroutines.Goroutines()
+	goroutines.Goroutines2()
+	chn.Channels()
+	chn.Channels2()
+	chn.Channels3()*/
+	chn.Channels4()
 	fmt.Println("Program has ended.")
 }

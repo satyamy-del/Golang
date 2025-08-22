@@ -17,9 +17,11 @@ func find(num int, nums ...int) {
 		fmt.Println(num, "not found in ", nums)
 	}
 	fmt.Printf("\n")
+
 }
 
 func Variadic() {
+
 	find(89, 89, 90, 95)
 	find(45, 56, 67, 45, 90, 109)
 	find(78, 38, 56, 98)

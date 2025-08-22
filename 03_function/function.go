@@ -16,5 +16,5 @@ func sum(num []int) int {
 func Function() {
 	num := []int{1, 2, 3, 4, 5}
 	Total := sum(num)
-	fmt.Println("The total is:", Total)
+	fmt.Println("The total sum of num is:", Total)
 }

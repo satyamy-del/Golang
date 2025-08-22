@@ -22,10 +22,6 @@ func fun2() {
 	}
 
 	fmt.Println("Array b:", b)
-
-	for _, v := range b {
-		fmt.Println(v)
-	}
 }
 
 func Arrays() {
